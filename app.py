@@ -23,4 +23,3 @@ time.sleep(3)
 
 input("Press Enter to close the browser")
 driver.quit()
-
